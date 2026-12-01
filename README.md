@@ -13,3 +13,5 @@ You can convert colors, generate palettes, check contrast, gamut clamp, set up f
 ```bash
 npx skills add jakubkrehel/oklch-skill
 ```
+
+I write about color, motion and the details behind interfaces in [Interfaces →](https://interfaces.dev/?utm_source=github&utm_campaign=oklch-skill)
