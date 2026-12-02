@@ -14,4 +14,8 @@ You can convert colors, generate palettes, check contrast, gamut clamp, set up f
 npx skills add jakubkrehel/oklch-skill
 ```
 
-I write about color, motion and the details behind interfaces in [Interfaces →](https://interfaces.dev/?utm_source=github&utm_campaign=oklch-skill)
+<a href="https://interfaces.dev/?utm_source=oklch-skill">
+  <img width="320" height="168" alt="interfaces.dev" src="https://ho1jr3x2dcwdu3t5.public.blob.vercel-storage.com/og-readme.png" />
+</a>
+
+Read more in [Interfaces](https://interfaces.dev/?utm_source=oklch-skill), the first design engineering magazine.
