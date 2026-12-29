@@ -14,7 +14,7 @@ Lc (Lightness Contrast) measures the perceived contrast between foreground and b
 | Large text | Lc 45 | Lc 60 |
 | UI components | Lc 30 | — |
 
-APCA's Lc value is signed — positive means light text on dark background, negative means dark text on light. Use the absolute value for threshold comparison.
+APCA's Lc value is signed — positive means dark text on light background, negative means light text on dark. Use the absolute value for threshold comparison.
 
 ## WCAG 2 thresholds (for legal compliance)
 
